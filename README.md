@@ -23,6 +23,6 @@ pie title Pets adopted by volunteers
 ```
 
 | First Header  | Second Header |       555     | 
-| ------------- | -------------  |       daria|
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |ryyuyu
+| ------------- | -------------  |  ----|
+| Content Cell  | Content Cell  |         | 
+| Content Cell  | Content Cell  |ryyuyu    | 
